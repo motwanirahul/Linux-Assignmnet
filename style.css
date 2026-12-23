@@ -1,0 +1,180 @@
+/* ---------- General Styling ---------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0b1f3a;
+    color: #dbeafe;
+}
+
+/* ---------- Header ---------- */
+
+.topbar {
+    background-color: #1565c0;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid #64b5f6;
+}
+
+/* ---------- Main Layout ---------- */
+
+.layout {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    min-height: calc(100vh - 100px);
+}
+
+/* ---------- Sidebar ---------- */
+
+.sidebar {
+    width: 250px;
+    min-width: 220px;
+    background-color: #102f54;
+    padding: 15px;
+    border: 1px solid #2d5b86;
+    border-radius: 8px;
+}
+
+.sidebar label {
+    display: block;
+    padding: 13px;
+    margin-bottom: 8px;
+    background-color: #1c4b78;
+    color: #dbeafe;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.sidebar label:hover {
+    background-color: #2d69a8;
+    color: #ffffff;
+}
+
+/* ---------- Hide Radio Buttons ---------- */
+
+.layout input[type="radio"] {
+    display: none;
+}
+
+/* ---------- Selected Assignment ---------- */
+
+#a1:checked ~ .sidebar label[for="a1"],
+#a2:checked ~ .sidebar label[for="a2"],
+#a3:checked ~ .sidebar label[for="a3"],
+#a4:checked ~ .sidebar label[for="a4"],
+#a5:checked ~ .sidebar label[for="a5"],
+#a6:checked ~ .sidebar label[for="a6"],
+#a7:checked ~ .sidebar label[for="a7"],
+#a8:checked ~ .sidebar label[for="a8"],
+#a9:checked ~ .sidebar label[for="a9"],
+#a10:checked ~ .sidebar label[for="a10"],
+#a11:checked ~ .sidebar label[for="a11"],
+#a12:checked ~ .sidebar label[for="a12"],
+#a13:checked ~ .sidebar label[for="a13"],
+#a14:checked ~ .sidebar label[for="a14"] {
+    background-color: #90caf9;
+    color: #0d47a1;
+    font-weight: bold;
+}
+
+/* ---------- Content Area ---------- */
+
+.content {
+    flex: 1;
+    background-color: #12355b;
+    padding: 25px;
+    border: 1px solid #2d5b86;
+    border-radius: 8px;
+    min-width: 0;
+}
+
+.assignment {
+    display: none;
+}
+
+#a1:checked ~ .content .assignment1,
+#a2:checked ~ .content .assignment2,
+#a3:checked ~ .content .assignment3,
+#a4:checked ~ .content .assignment4,
+#a5:checked ~ .content .assignment5,
+#a6:checked ~ .content .assignment6,
+#a7:checked ~ .content .assignment7,
+#a8:checked ~ .content .assignment8,
+#a9:checked ~ .content .assignment9,
+#a10:checked ~ .content .assignment10,
+#a11:checked ~ .content .assignment11,
+#a12:checked ~ .content .assignment12,
+#a13:checked ~ .content .assignment13,
+#a14:checked ~ .content .assignment14 {
+    display: block;
+}
+
+/* ---------- Headings and Text ---------- */
+
+.content h2 {
+    color: #ffffff;
+    margin-bottom: 18px;
+}
+
+.content h3 {
+    color: #bfdbfe;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.content p {
+    color: #dbeafe;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+/* ---------- Code Blocks ---------- */
+
+pre {
+    background-color: #071a33;
+    color: #dbeafe;
+    padding: 18px;
+    border: 1px solid #2d5b86;
+    border-radius: 6px;
+    overflow-x: auto;
+    line-height: 1.6;
+    margin: 12px 0;
+}
+
+code {
+    font-family: Consolas, monospace;
+}
+
+/* ---------- Footer ---------- */
+
+footer {
+    background-color: #0d2e54;
+    color: #bfdbfe;
+    text-align: center;
+    padding: 15px;
+    border-top: 1px solid #64b5f6;
+}
+
+/* ---------- Responsive Design ---------- */
+
+@media (max-width: 768px) {
+    .layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .content {
+        width: 100%;
+    }
+}
